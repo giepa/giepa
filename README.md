@@ -10,6 +10,7 @@ I build internal developer platforms that let developers request a database, a s
 
 #### Latest writing
 
+- [Hosting vLLM on EKS with CAST AI](https://gideonmaree.dev/articles/hosting-vllm-on-eks-with-cast-ai) ([video](https://www.youtube.com/watch?v=stExNuCqoPU))
 - [Adopting Existing AWS Resources with Crossplane](https://gideonmaree.dev/articles/adopting-existing-aws-resources)
 - [Terraform or Crossplane?](https://gideonmaree.dev/articles/terraform-or-crossplane)
 - [How to Accidentally Become a Platform Engineer](https://gideonmaree.dev/articles/how-to-accidentally-become-a-platform-engineer)
